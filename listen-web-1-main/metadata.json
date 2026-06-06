@@ -1,0 +1,8 @@
+{
+  "name": "Listening Review",
+  "description": "An English listening practice app with TTS audio, meaning matching, spelling checks, mistake tracking, and batch imports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
